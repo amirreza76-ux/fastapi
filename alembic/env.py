@@ -17,6 +17,7 @@ config = context.config
 db_url = (
     f"postgresql+psycopg://{setting.database_username}:{password}"
     f"@{setting.database_hostname}:{setting.database_port}/{setting.database_name}"
+    
 )
 config.set_main_option("sqlalchemy.url", db_url.replace("%", "%%"))
 
